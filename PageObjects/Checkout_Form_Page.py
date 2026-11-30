@@ -68,10 +68,9 @@ class CheckoutFormPage(BasePage):
     def navigate_to_checkout_overview_page(self, plp, cart_page, checkout_form_page):
         plp.click_cart_button()
         cart_page.click_checkout_button()
-        checkout_form_page.click_on_continue_button()
-        checkout_form_page.enter_first_name("John")
-        checkout_form_page.enter_last_name("wick")
-        checkout_form_page.enter_post_code("2154")
-        checkout_form_page.click_on_continue_button()
+        checkout_form_page.enter_first_name("Rohit")
+        checkout_form_page.enter_last_name("Sharma")
+        checkout_form_page.enter_post_code("4545")
+        checkout_form_page.click_continue_btn()
         checkout_page = CheckoutPage(self.page)
         return checkout_page
