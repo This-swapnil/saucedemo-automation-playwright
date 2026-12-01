@@ -1,0 +1,8 @@
+playwright
+pytest
+pytest-order
+allure-pytest
+pytest-html
+pandas
+openpyxl
+allure-python-commons
